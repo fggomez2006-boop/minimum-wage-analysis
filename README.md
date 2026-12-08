@@ -31,18 +31,19 @@ Changed the part-time employment from 0.5 to 0.4. This change did not have a big
 | Wendy's | 13 | 39 | 3.417 |
 
 ![Employment Changes Across Fast-Food Chains](chain_results.png)
+
 Burger King had the highest DiD (4.39) and KFC had the lowest with -1.594. The employment in KFC did rise in both New Jersey and Pennsylvania, but Pennsylvania had the higher increase.
 
 ## Conclusions and Limitations
 Overall, the results found do suggest that a higher minimum wage does not reduce employment and can actually do the opposite and give a positive affect. However, we did see that the employment changes across the four chains did differ.
 A limitation in this study is that some of the sample sizes from the fast-food chains were small. This can lead to the outcomes being less precise. Another limitation is that 26 of the fast-food restaurants were excluded due to having missing data. 
-Explain what you learned about your research
-question and identify important limitations.
+
 
 ## Project Resources
 - [Jupyter Notebook](http://localhost:8889/notebooks/ECON_3015A_Minimum_Wage_Final.ipynb)
 - [Original Project](https://github.com/AnthonyPuggs/CardKrueger1994Replication)
 - [Data Source](https://davidcard.berkeley.edu/data_sets/njmin.zip)
 - [Card and Krueger Research Paper](https://www.jstor.org/stable/2118030?utm_source=chatgpt.com)
+
 This project was completed as part of ECON 3015A
 at California Polytechnic State University.
