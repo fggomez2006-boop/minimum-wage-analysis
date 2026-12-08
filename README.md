@@ -29,7 +29,8 @@ Changed the part-time employment from 0.5 to 0.4. This change did not have a big
 | KFC | 12 | 67 | -1.594 |
 | Roy Rogers | 17 | 77 | 2.488 |
 | Wendy's | 13 | 39 | 3.417 |
-[Employment Changes Across Fast-Food Chains](chain_results.png)
+
+![Employment Changes Across Fast-Food Chains](chain_results.png)
 Burger King had the highest DiD (4.39) and KFC had the lowest with -1.594. The employment in KFC did rise in both New Jersey and Pennsylvania, but Pennsylvania had the higher increase.
 
 ## Conclusions and Limitations
